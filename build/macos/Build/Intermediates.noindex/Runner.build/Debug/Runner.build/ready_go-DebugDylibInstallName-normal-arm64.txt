@@ -1,1 +1,0 @@
-@rpath/ready_go.debug.dylib
